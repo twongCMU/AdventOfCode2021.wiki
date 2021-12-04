@@ -8,4 +8,5 @@ Friends (alphabetical):
  * Roosevelt (this repo) https://github.com/twongCMU/AdventOfCode2021
  * ViralStitch https://git.sr.ht/~cdv/aoc-2021/tree
 
-
+AOC 2020 friends:
+ * https://github.com/twongCMU/aoc2020/wiki

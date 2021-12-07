@@ -8,6 +8,7 @@ Friends (alphabetical):
  * mithodin https://github.com/mithodin/adventOfCode/tree/master/2021
  * Roosevelt (this repo) https://github.com/twongCMU/AdventOfCode2021
  * ViralStitch https://git.sr.ht/~cdv/aoc-2021/tree
+ * ZeldaZach https://github.com/ZeldaZach/AdventOfCode2021
 
 AOC 2020 friends:
  * https://github.com/twongCMU/aoc2020/wiki

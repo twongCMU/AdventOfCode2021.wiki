@@ -10,5 +10,7 @@ Friends (alphabetical):
  * ViralStitch https://git.sr.ht/~cdv/aoc-2021/tree
  * ZeldaZach https://github.com/ZeldaZach/AdventOfCode2021
 
+Fun:
+ * twitter art https://twitter.com/GaryJGrady
 AOC 2020 friends:
  * https://github.com/twongCMU/aoc2020/wiki

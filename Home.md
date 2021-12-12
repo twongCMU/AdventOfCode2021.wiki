@@ -12,5 +12,6 @@ Friends (alphabetical):
 
 Fun:
  * twitter art https://twitter.com/GaryJGrady
+
 AOC 2020 friends:
  * https://github.com/twongCMU/aoc2020/wiki
